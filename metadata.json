@@ -1,0 +1,8 @@
+{
+  "name": "Collecti",
+  "description": "A beautiful, minimalist app for tracking your personal collections with AI-powered insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
